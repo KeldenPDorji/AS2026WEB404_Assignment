@@ -1,0 +1,18 @@
+{
+  "name": "as2026web404-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web security practicals: CSRF, File Upload, SQL Injection, Command Injection, JWT",
+  "scripts": {
+    "csrf": "node 01-CSRF/app.js",
+    "upload": "node 02-File-Upload/app.js",
+    "sqli": "node 03-SQL-Injection/app.js",
+    "cmdi": "node 04-Command-Injection/app.js",
+    "jwt": "node 05-JWT/app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.0"
+  }
+}

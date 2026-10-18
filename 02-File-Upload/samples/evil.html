@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+<body>
+<h1>Uploaded HTML page</h1>
+<script>
+  // If this file can be uploaded AND served as text/html, this script runs in
+  // the victim site's origin => stored XSS. It could steal cookies/session.
+  alert('XSS from an uploaded file! document.cookie = ' + document.cookie);
+</script>
+</body>
+</html>
