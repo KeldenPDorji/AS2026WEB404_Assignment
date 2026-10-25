@@ -30,3 +30,8 @@ MODE=secure     npm run cmdi
 ```
 
 See each folder's `README.md` for the attack walkthrough and the defenses.
+
+## Reports
+- [REPORT.md](REPORT.md): the full combined report covering all five practicals.
+- Each folder also has its own `REPORT.md` (e.g. [01-CSRF/REPORT.md](01-CSRF/REPORT.md))
+  with the standalone writeup for that practical.
